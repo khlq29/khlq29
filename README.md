@@ -93,15 +93,33 @@ I have a Bachelor of Technology from MJ College of Engineering and Technology (M
 
 ## Projects
 
-<p>
-<a href="https://github.com/khlq29/riffle"><img src="art/riffle.webp" width="415" alt="Riffle showing a sunset over the sea, with a strip of thumbnails along the bottom"></a>
-<a href="https://github.com/Iamshaibaz/pulse"><img src="art/pulse.webp" width="415" alt="Pulse on a Mac, showing live graphs of the processor and memory"></a>
-</p>
+<a href="https://aminasflavourlab.vercel.app/"><img src="art/afl.webp" align="left" width="45%" alt="Amina's Flavour Lab: a menu with two dishes in the cart, and a phone with a delivery map and buttons to order on WhatsApp or Instagram"></a> **[Amina's Flavour Lab](https://aminasflavourlab.vercel.app/)**<br>
+I built the ordering site of a home kitchen in Hyderabad. You pick your dishes, pin your place on the map, and the order is typed into WhatsApp for you. For the owner, I also built an admin site for the menu, invoices and meal subscriptions, and an Android app for the menu and invoices.
 
-- **[Riffle](https://github.com/khlq29/riffle):** a fast, full-screen photo and video viewer for the Mac. One command installs it, and every change is tested on macOS 15 and 26.
-- **[Pulse](https://github.com/Iamshaibaz/pulse):** a live system monitor for Linux and macOS, by Iamshaibaz. I made the Mac version, the hardware page, the one-command installer and most of the live graphs.
-- **Food ordering for a home kitchen:** a menu, a cart, ordering over WhatsApp, invoices and meal subscriptions, with an admin site and an Android app for the owner. The code is private.
-- **[My portfolio](https://github.com/khlq29/khlq29.github.io):** plain HTML, CSS and JavaScript that tests itself. Its [Playwright tests](https://github.com/khlq29/khlq29.github.io/tree/main/tests) check that every bug you can hide is caught, and only that bug. And [a script](https://github.com/khlq29/khlq29.github.io/tree/main/mutants) tests the tests: it makes small mistakes in the page, one at a time, and each time a test has to fail.
+Made with Next.js, React, TypeScript, PostgreSQL and Kotlin. The code is private.
+
+<br clear="left">
+
+<a href="https://github.com/khlq29/riffle"><img src="art/riffle.webp" align="left" width="45%" alt="Riffle showing a sunset over the sea, with a strip of thumbnails along the bottom"></a> **[Riffle](https://github.com/khlq29/riffle)**<br>
+A fast, full-screen photo and video viewer for the Mac. Open one photo, then swipe through the whole folder. One command installs it.
+
+Made with Swift and AppKit. Every change is tested on macOS 15 and 26.
+
+<br clear="left">
+
+<a href="https://github.com/Iamshaibaz/pulse"><img src="art/pulse.webp" align="left" width="45%" alt="Pulse on a Mac, showing live graphs of the processor and memory"></a> **[Pulse](https://github.com/Iamshaibaz/pulse)**<br>
+A live system monitor for Linux and macOS, by Iamshaibaz. I made the Mac version, the hardware page, the one-command installer and most of the live graphs.
+
+Made with Python and GTK 4.
+
+<br clear="left">
+
+<a href="https://khlq29.github.io/"><img src="art/portfolio.webp" align="left" width="45%" alt="My portfolio after a crash test. Its sign says 1 bug found, and a red bug lies on the road."></a> **[My portfolio](https://khlq29.github.io/)**<br>
+A web page that tests itself. Its [Playwright tests](https://github.com/khlq29/khlq29.github.io/tree/main/tests) check that every bug you can hide is caught, and only that bug. And [a script](https://github.com/khlq29/khlq29.github.io/tree/main/mutants) tests the tests: it makes small mistakes in the page, one at a time, and each time a test has to fail.
+
+Made with [plain HTML, CSS and JavaScript](https://github.com/khlq29/khlq29.github.io).
+
+<br clear="left">
 
 ## Tools and methods
 
