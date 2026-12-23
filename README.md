@@ -103,13 +103,14 @@ I have a Bachelor of Technology from MJ College of Engineering and Technology (M
 - **Food ordering for a home kitchen:** a menu, a cart, ordering over WhatsApp, invoices and meal subscriptions, with an admin site and an Android app for the owner. The code is private.
 - **[My portfolio](https://github.com/khlq29/khlq29.github.io):** plain HTML, CSS and JavaScript that tests itself. Its [Playwright tests](https://github.com/khlq29/khlq29.github.io/tree/main/tests) check that every bug you can hide is caught, and only that bug. And [a script](https://github.com/khlq29/khlq29.github.io/tree/main/mutants) tests the tests: it makes small mistakes in the page, one at a time, and each time a test has to fail.
 
-## Tools I've worked with
+## Tools and methods
 
-**Testing**
+**Test automation**
 
 <p>
 <picture><img src="art/plates/playwright.svg" height="32" alt="Playwright"></picture>
 <picture><img src="art/plates/selenium.svg" height="32" alt="Selenium"></picture>
+<picture><img src="art/plates/selenium-grid.svg" height="32" alt="Selenium Grid"></picture>
 <picture><img src="art/plates/rest-assured.svg" height="32" alt="Rest Assured"></picture>
 <picture><img src="art/plates/cypress.svg" height="32" alt="Cypress"></picture>
 <picture><img src="art/plates/appium.svg" height="32" alt="Appium"></picture>
@@ -117,6 +118,7 @@ I have a Bachelor of Technology from MJ College of Engineering and Technology (M
 <picture><img src="art/plates/postman.svg" height="32" alt="Postman"></picture>
 <picture><img src="art/plates/testng.svg" height="32" alt="TestNG"></picture>
 <picture><img src="art/plates/cucumber.svg" height="32" alt="Cucumber"></picture>
+<picture><img src="art/plates/gherkin.svg" height="32" alt="Gherkin"></picture>
 <picture><img src="art/plates/jest.svg" height="32" alt="Jest"></picture>
 <picture><img src="art/plates/vitest.svg" height="32" alt="Vitest"></picture>
 </p>
@@ -129,6 +131,8 @@ I have a Bachelor of Technology from MJ College of Engineering and Technology (M
 <picture><img src="art/plates/java.svg" height="32" alt="Java"></picture>
 <picture><img src="art/plates/python.svg" height="32" alt="Python"></picture>
 <picture><img src="art/plates/sql.svg" height="32" alt="SQL"></picture>
+<picture><img src="art/plates/html.svg" height="32" alt="HTML"></picture>
+<picture><img src="art/plates/css.svg" height="32" alt="CSS"></picture>
 <picture><img src="art/plates/react.svg" height="32" alt="React"></picture>
 <picture><img src="art/plates/next-js.svg" height="32" alt="Next.js"></picture>
 <picture><img src="art/plates/tailwind-css.svg" height="32" alt="Tailwind CSS"></picture>
@@ -138,6 +142,11 @@ I have a Bachelor of Technology from MJ College of Engineering and Technology (M
 <picture><img src="art/plates/prisma.svg" height="32" alt="Prisma"></picture>
 <picture><img src="art/plates/typeorm.svg" height="32" alt="TypeORM"></picture>
 <picture><img src="art/plates/twilio.svg" height="32" alt="Twilio"></picture>
+<picture><img src="art/plates/swagger.svg" height="32" alt="Swagger"></picture>
+<picture><img src="art/plates/openapi.svg" height="32" alt="OpenAPI"></picture>
+<picture><img src="art/plates/microservices.svg" height="32" alt="Microservices"></picture>
+<picture><img src="art/plates/maven.svg" height="32" alt="Maven"></picture>
+<picture><img src="art/plates/gradle.svg" height="32" alt="Gradle"></picture>
 </p>
 
 **Data**
@@ -156,13 +165,55 @@ I have a Bachelor of Technology from MJ College of Engineering and Technology (M
 <picture><img src="art/plates/gitlab-ci.svg" height="32" alt="GitLab CI"></picture>
 <picture><img src="art/plates/github-actions.svg" height="32" alt="GitHub Actions"></picture>
 <picture><img src="art/plates/jenkins.svg" height="32" alt="Jenkins"></picture>
+<picture><img src="art/plates/aws-codepipeline.svg" height="32" alt="AWS CodePipeline"></picture>
+<picture><img src="art/plates/aws-codebuild.svg" height="32" alt="AWS CodeBuild"></picture>
 <picture><img src="art/plates/docker.svg" height="32" alt="Docker"></picture>
 <picture><img src="art/plates/kubernetes.svg" height="32" alt="Kubernetes"></picture>
 <picture><img src="art/plates/aws.svg" height="32" alt="AWS"></picture>
+<picture><img src="art/plates/s3.svg" height="32" alt="S3"></picture>
+<picture><img src="art/plates/ses.svg" height="32" alt="SES"></picture>
+<picture><img src="art/plates/sns.svg" height="32" alt="SNS"></picture>
 <picture><img src="art/plates/digitalocean.svg" height="32" alt="DigitalOcean"></picture>
 <picture><img src="art/plates/linux.svg" height="32" alt="Linux"></picture>
+<picture><img src="art/plates/yaml.svg" height="32" alt="YAML"></picture>
 <picture><img src="art/plates/sentry.svg" height="32" alt="Sentry"></picture>
 <picture><img src="art/plates/dynatrace.svg" height="32" alt="Dynatrace"></picture>
+<picture><img src="art/plates/git.svg" height="32" alt="Git"></picture>
+<picture><img src="art/plates/github.svg" height="32" alt="GitHub"></picture>
+<picture><img src="art/plates/gitlab.svg" height="32" alt="GitLab"></picture>
+</p>
+
+**Kinds of testing**
+
+<p>
+<picture><img src="art/plates/unit.svg" height="32" alt="Unit"></picture>
+<picture><img src="art/plates/integration.svg" height="32" alt="Integration"></picture>
+<picture><img src="art/plates/end-to-end.svg" height="32" alt="End-to-end"></picture>
+<picture><img src="art/plates/api.svg" height="32" alt="API"></picture>
+<picture><img src="art/plates/database.svg" height="32" alt="Database"></picture>
+<picture><img src="art/plates/regression.svg" height="32" alt="Regression"></picture>
+<picture><img src="art/plates/smoke.svg" height="32" alt="Smoke"></picture>
+<picture><img src="art/plates/sanity.svg" height="32" alt="Sanity"></picture>
+<picture><img src="art/plates/cross-browser.svg" height="32" alt="Cross-browser"></picture>
+<picture><img src="art/plates/performance.svg" height="32" alt="Performance"></picture>
+<picture><img src="art/plates/load.svg" height="32" alt="Load"></picture>
+<picture><img src="art/plates/stress.svg" height="32" alt="Stress"></picture>
+<picture><img src="art/plates/concurrency.svg" height="32" alt="Concurrency"></picture>
+<picture><img src="art/plates/exploratory.svg" height="32" alt="Exploratory"></picture>
+<picture><img src="art/plates/risk-based.svg" height="32" alt="Risk-based"></picture>
+</p>
+
+**Methods**
+
+<p>
+<picture><img src="art/plates/agile.svg" height="32" alt="Agile"></picture>
+<picture><img src="art/plates/scrum.svg" height="32" alt="Scrum"></picture>
+<picture><img src="art/plates/bdd.svg" height="32" alt="BDD"></picture>
+<picture><img src="art/plates/tdd.svg" height="32" alt="TDD"></picture>
+<picture><img src="art/plates/ci-cd.svg" height="32" alt="CI/CD"></picture>
+<picture><img src="art/plates/test-strategy.svg" height="32" alt="Test strategy"></picture>
+<picture><img src="art/plates/test-framework-design.svg" height="32" alt="Test framework design"></picture>
+<picture><img src="art/plates/defect-analysis.svg" height="32" alt="Defect analysis"></picture>
 </p>
 
 ## Say hi
