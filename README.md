@@ -1,31 +1,170 @@
-<h2> Hi, I'm Khaliq Anwar! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<img align='right' src="images/giphy.gif" width="150">
-<p><em>Sr. QA Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+<p><a href="https://khlq29.github.io/">
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 860px)" srcset="art/hero-tall.svg">
+  <img src="art/hero-wide.svg" width="100%" alt="Khaliq Anwar, Senior SDET. I test, build and ship web apps. In the picture, a crash-test dummy drives a web page into a barrier. A red bug falls out, a jar catches it, and the page passes its next test.">
+</picture>
+</a></p>
 
+Hi, I'm Khaliq, and I live in Hyderabad, India. SDET stands for software development engineer in test: I've been testing software since 2019, and today I also build features and release them to production.
 
-[![Linkedin: khaliqanwar](https://img.shields.io/badge/-khaliqanwar-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/khaliq-anwar-b35322114/)](https://www.linkedin.com/in/khaliq-anwar-b35322114/)
-[![GitHub khlq29](https://img.shields.io/github/followers/khlq29?label=follow&style=social)](https://github.com/khlq29)
+<p>
+<a href="https://khlq29.github.io/"><img src="art/button-portfolio.svg" height="46" alt="Crash test my portfolio"></a>
+<a href="https://www.linkedin.com/in/khaliq-anwar-b35322114/"><img src="art/button-linkedin.svg" height="46" alt="LinkedIn"></a>
+</p>
 
+## Hide a bug in my portfolio
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+My portfolio is a web page that tests itself in your browser. Each switch opens it with one bug hidden inside. See if it gets caught.
 
-```javascript
-const khaliq = {
-  language: [Java, Javascript, Typescript],
-  automationTestingTools: [Selenium, Rest_Assured, Postman, TestNG, Jest, Vitest, Mocha, Jasmine, Playwright],
-  BuildManagementTools: [Maven, Gradle, NodeJs, npm, yarn, pnpm, bun],
-  performanceTestingTools: [JMeter, Load_Runner],
-  cloudServices: [AWS, CloudWatch, Lambda, SNS, SES, SQS, Azure, Cloud_Computing],
-  containerizationAndOrchestration: [Docker, Kubernetes],
-  versionControlAndCollaboration: [Git, Github, Gitlab],
-  others: [Microservices, Neo4j, DevOps, Pipeline, Agile, Cucumber_BDD, MySQL, Postgres, Redis, TypeORM, Integrations],
-  CI/CD: ["Jenkins", "Github_Actions", "Gitlab CI/CD"],
+<p>
+<a href="https://khlq29.github.io/?bug=contrast"><img src="art/bug-contrast.svg" height="44" alt="Fade some text"></a>
+<a href="https://khlq29.github.io/?bug=links"><img src="art/bug-links.svg" height="44" alt="Break a link"></a>
+<a href="https://khlq29.github.io/?bug=pictures"><img src="art/bug-pictures.svg" height="44" alt="Remove a picture's description"></a>
+<a href="https://khlq29.github.io/?bug=fits"><img src="art/bug-fits.svg" height="44" alt="Push the page off the screen"></a>
+<a href="https://khlq29.github.io/?bug=dates"><img src="art/bug-dates.svg" height="44" alt="Mix up my dates"></a>
+</p>
 
-  challenge: "I am doing the #100DaysOfCode challenge focused on javascript/typescript"
-}
-```
+Before any change goes live, Playwright also tests the page in Chromium, Firefox and WebKit.
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+[![Result of the latest portfolio tests](https://github.com/khlq29/khlq29.github.io/actions/workflows/site.yml/badge.svg)](https://github.com/khlq29/khlq29.github.io/actions/workflows/site.yml)
 
----
+## What I do
+
+**Testing:** I test web apps from end to end, including their APIs and databases. Since April 2026 I've added more than 1,300 test files to one product. Earlier I built five test frameworks with Selenium, TestNG and Playwright.
+
+**Development:** I built most of the medical-record and CRM imports, text messaging and admin tools of a healthcare platform. I use TypeScript, React, Node.js, PostgreSQL and Redis.
+
+**DevOps:** I released to production more than 90 times in 2026. In the team's GitLab pipeline I split the unit tests into 8 parallel jobs and added the API contract check. For side projects I use GitHub Actions, Docker, Vercel and Render.
+
+<p><picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 860px)" srcset="art/pipeline-tall.svg">
+  <img src="art/pipeline-wide.svg" width="100%" alt="A web page drives through a row of gates: lint and types, 8 unit test jobs, 4 database test jobs, API contract, security, build, migration, staging and production. Each gate opens when its check passes.">
+</picture></p>
+
+This is the route a change takes on my main project at work: lint and types, unit tests, database tests, API contract and security side by side, then the build, the database migration, staging and production.
+
+These days most of my code is written with Claude Code. I test it and release it to production myself.
+
+## The road so far
+
+<p><picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 860px)" srcset="art/road-tall.svg">
+  <img src="art/road-wide.svg" width="100%" alt="A night drive past four milestones: 2015 B.Tech at MJCET in Hyderabad, 2019 QA engineer at Inquipo in Bengaluru, 2024 QA engineer at Insource India (remote), 2025 Senior SDET at Insource India (remote).">
+</picture></p>
+
+Open a job to see what I did there.
+
+<details>
+<summary><b>Senior SDET and software engineer</b> at Insource India / Vacchi Venture LLP, remote, March 2025 to now</summary>
+
+- Built most of the medical-record and CRM imports, mass texts and admin tools of a healthcare platform
+- Release my own changes to production through the team's GitLab pipelines
+- Test sign-in, messaging, scheduling and workflow automation from end to end
+- Test webhooks on more than 10 endpoints with bad data, duplicates and retries
+- Built regression, smoke and sanity suites, so a release can go out the same day
+- Wrote integration tests for 5 medical-record and CRM systems, from the import to the database
+- Wrote API tests for more than 30 endpoints, catching more than 15 defects before production
+
+</details>
+
+<details>
+<summary><b>QA engineer</b> at Insource India / Vacchi Venture LLP, remote, March 2024 to February 2025</summary>
+
+- Started the end-to-end tests, covering more than 20 critical workflows
+- Wrote unit and integration tests with Vitest, against PostgreSQL and Redis in Docker, with coverage reports
+- Found 5 places that slowed down under load, before release
+- Ran regression, smoke and sanity tests for deployments
+
+</details>
+
+<details>
+<summary><b>QA engineer</b> at Inquipo Technologies, Bengaluru, June 2019 to January 2024</summary>
+
+- Delivered 5 test automation frameworks with Selenium, TestNG and Playwright
+- Automated API tests for more than 50 endpoints with Rest Assured and Playwright
+- Tested 4 client projects in Chromium, Firefox and WebKit
+- Set up behaviour-driven testing with Cucumber, and ran the automated tests in AWS CodePipeline
+- Reviewed more than 100 pull requests for clean, maintainable test code
+- Led QA for 3 products that launched without a critical defect
+
+</details>
+
+I have a Bachelor of Technology from MJ College of Engineering and Technology (MJCET) in Hyderabad, 2015 to 2019.
+
+## Projects
+
+<p>
+<a href="https://github.com/khlq29/riffle"><img src="art/riffle.webp" width="415" alt="Riffle showing a sunset over the sea, with a strip of thumbnails along the bottom"></a>
+<a href="https://github.com/Iamshaibaz/pulse"><img src="art/pulse.webp" width="415" alt="Pulse on a Mac, showing live graphs of the processor and memory"></a>
+</p>
+
+- **[Riffle](https://github.com/khlq29/riffle):** a fast, full-screen photo and video viewer for the Mac. One command installs it, and every change is tested on macOS 15 and 26.
+- **[Pulse](https://github.com/Iamshaibaz/pulse):** a live system monitor for Linux and macOS, by Iamshaibaz. I made the Mac version, the hardware page, the one-command installer and most of the live graphs.
+- **Food ordering for a home kitchen:** a menu, a cart, ordering over WhatsApp, invoices and meal subscriptions, with an admin site and an Android app for the owner. The code is private.
+- **[My portfolio](https://github.com/khlq29/khlq29.github.io):** plain HTML, CSS and JavaScript that tests itself. Its [Playwright tests](https://github.com/khlq29/khlq29.github.io/tree/main/tests) check that every bug you can hide is caught, and only that bug. And [a script](https://github.com/khlq29/khlq29.github.io/tree/main/mutants) tests the tests: it makes small mistakes in the page, one at a time, and each time a test has to fail.
+
+## Tools I've worked with
+
+**Testing**
+
+<p>
+<picture><img src="art/plates/playwright.svg" height="32" alt="Playwright"></picture>
+<picture><img src="art/plates/selenium.svg" height="32" alt="Selenium"></picture>
+<picture><img src="art/plates/rest-assured.svg" height="32" alt="Rest Assured"></picture>
+<picture><img src="art/plates/cypress.svg" height="32" alt="Cypress"></picture>
+<picture><img src="art/plates/appium.svg" height="32" alt="Appium"></picture>
+<picture><img src="art/plates/jmeter.svg" height="32" alt="JMeter"></picture>
+<picture><img src="art/plates/postman.svg" height="32" alt="Postman"></picture>
+<picture><img src="art/plates/testng.svg" height="32" alt="TestNG"></picture>
+<picture><img src="art/plates/cucumber.svg" height="32" alt="Cucumber"></picture>
+<picture><img src="art/plates/jest.svg" height="32" alt="Jest"></picture>
+<picture><img src="art/plates/vitest.svg" height="32" alt="Vitest"></picture>
+</p>
+
+**Development**
+
+<p>
+<picture><img src="art/plates/typescript.svg" height="32" alt="TypeScript"></picture>
+<picture><img src="art/plates/javascript.svg" height="32" alt="JavaScript"></picture>
+<picture><img src="art/plates/java.svg" height="32" alt="Java"></picture>
+<picture><img src="art/plates/python.svg" height="32" alt="Python"></picture>
+<picture><img src="art/plates/sql.svg" height="32" alt="SQL"></picture>
+<picture><img src="art/plates/react.svg" height="32" alt="React"></picture>
+<picture><img src="art/plates/next-js.svg" height="32" alt="Next.js"></picture>
+<picture><img src="art/plates/tailwind-css.svg" height="32" alt="Tailwind CSS"></picture>
+<picture><img src="art/plates/node-js.svg" height="32" alt="Node.js"></picture>
+<picture><img src="art/plates/express.svg" height="32" alt="Express"></picture>
+<picture><img src="art/plates/fastify.svg" height="32" alt="Fastify"></picture>
+<picture><img src="art/plates/prisma.svg" height="32" alt="Prisma"></picture>
+<picture><img src="art/plates/typeorm.svg" height="32" alt="TypeORM"></picture>
+<picture><img src="art/plates/twilio.svg" height="32" alt="Twilio"></picture>
+</p>
+
+**Data**
+
+<p>
+<picture><img src="art/plates/postgresql.svg" height="32" alt="PostgreSQL"></picture>
+<picture><img src="art/plates/mysql.svg" height="32" alt="MySQL"></picture>
+<picture><img src="art/plates/mongodb.svg" height="32" alt="MongoDB"></picture>
+<picture><img src="art/plates/redis.svg" height="32" alt="Redis"></picture>
+<picture><img src="art/plates/neo4j.svg" height="32" alt="Neo4j"></picture>
+</p>
+
+**DevOps**
+
+<p>
+<picture><img src="art/plates/gitlab-ci.svg" height="32" alt="GitLab CI"></picture>
+<picture><img src="art/plates/github-actions.svg" height="32" alt="GitHub Actions"></picture>
+<picture><img src="art/plates/jenkins.svg" height="32" alt="Jenkins"></picture>
+<picture><img src="art/plates/docker.svg" height="32" alt="Docker"></picture>
+<picture><img src="art/plates/kubernetes.svg" height="32" alt="Kubernetes"></picture>
+<picture><img src="art/plates/aws.svg" height="32" alt="AWS"></picture>
+<picture><img src="art/plates/digitalocean.svg" height="32" alt="DigitalOcean"></picture>
+<picture><img src="art/plates/linux.svg" height="32" alt="Linux"></picture>
+<picture><img src="art/plates/sentry.svg" height="32" alt="Sentry"></picture>
+<picture><img src="art/plates/dynatrace.svg" height="32" alt="Dynatrace"></picture>
+</p>
+
+## Say hi
+
+I love connecting with different people, so if you want to say hi, [find me on LinkedIn](https://www.linkedin.com/in/khaliq-anwar-b35322114/). I'll be happy to meet you. :)
