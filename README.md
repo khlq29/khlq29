@@ -96,7 +96,7 @@ I have a Bachelor of Technology from MJ College of Engineering and Technology (M
 <a href="https://aminasflavourlab.vercel.app/"><img src="art/afl.webp" align="left" width="45%" alt="Amina's Flavour Lab: a menu with two dishes in the cart, and a phone with a delivery map and buttons to order on WhatsApp or Instagram"></a> **[Amina's Flavour Lab](https://aminasflavourlab.vercel.app/)**<br>
 I built the ordering site of a home kitchen in Hyderabad. You pick your dishes, pin your place on the map, and the order is typed into WhatsApp for you. For the owner, I also built an admin site for the menu, invoices and meal subscriptions, and an Android app for the menu and invoices.
 
-Made with Next.js, React, TypeScript, PostgreSQL and Kotlin. The code is private.
+Made with Next.js, React, TypeScript, PostgreSQL and Kotlin. The site is live, but the code is private.
 
 <br clear="left">
 
@@ -117,7 +117,7 @@ Made with Python and GTK 4.
 <a href="https://khlq29.github.io/"><img src="art/portfolio.webp" align="left" width="45%" alt="My portfolio after a crash test. Its sign says 1 bug found, and a red bug lies on the road."></a> **[My portfolio](https://khlq29.github.io/)**<br>
 A web page that tests itself. Its [Playwright tests](https://github.com/khlq29/khlq29.github.io/tree/main/tests) check that every bug you can hide is caught, and only that bug. And [a script](https://github.com/khlq29/khlq29.github.io/tree/main/mutants) tests the tests: it makes small mistakes in the page, one at a time, and each time a test has to fail.
 
-Made with [plain HTML, CSS and JavaScript](https://github.com/khlq29/khlq29.github.io).
+Made with plain HTML, CSS and JavaScript. [Read the code](https://github.com/khlq29/khlq29.github.io).
 
 <br clear="left">
 
