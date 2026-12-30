@@ -135,7 +135,7 @@ Made with Python and GTK 4.
 
 <br clear="left">
 
-<a href="https://khlq29.github.io/"><img src="art/portfolio.webp" align="left" width="45%" alt="My portfolio after a crash test. Its sign says 1 bug found, and a red bug lies on the road."></a> **[My portfolio](https://khlq29.github.io/)**<br>
+<a href="https://khlq29.github.io/"><img src="art/portfolio.webp" align="left" width="45%" alt="My portfolio after a crash test. Its sign says 1 bug found, a red bug lies on the road, and a black box shows how fast the car was."></a> **[My portfolio](https://khlq29.github.io/)**<br>
 A web page that tests itself. Its [Playwright tests](https://github.com/khlq29/khlq29.github.io/tree/main/tests) check that every bug you can hide is caught, and only that bug. And [a script](https://github.com/khlq29/khlq29.github.io/tree/main/mutants) tests the tests: it makes small mistakes in the page, one at a time, and each time a test has to fail.
 
 Made with plain HTML, CSS and JavaScript. [Read the code](https://github.com/khlq29/khlq29.github.io).
