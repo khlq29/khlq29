@@ -12,6 +12,13 @@ Hi, I'm Khaliq, and I live in Hyderabad, India. SDET stands for software develop
 <a href="https://www.linkedin.com/in/khaliq-anwar-b35322114/"><img src="art/button-linkedin.svg" height="46" alt="LinkedIn"></a>
 </p>
 
+<p>
+<picture><img src="art/number-1300.svg" width="150" alt="More than 1300 test files added to one product since April 2026"></picture>
+<picture><img src="art/number-500.svg" width="150" alt="More than 500 merge requests merged since 2024"></picture>
+<picture><img src="art/number-90.svg" width="150" alt="More than 90 releases to production in 2026"></picture>
+<picture><img src="art/number-50.svg" width="150" alt="More than 50 critical workflows tested from end to end"></picture>
+</p>
+
 ## Hide a bug in my portfolio
 
 My portfolio is a web page that tests itself in your browser. Each switch opens it with one bug hidden inside. See if it gets caught.
