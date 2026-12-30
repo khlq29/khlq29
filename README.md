@@ -133,7 +133,7 @@ Made with Electron, React, TypeScript and SQLite. The code isn't public yet.
 <a href="https://github.com/Iamshaibaz/edit-pdf"><img src="art/pencil.webp" align="left" width="45%" alt="Blue Pencil: a line in the agreement of a garden club is being changed"></a> **[Blue Pencil](https://github.com/Iamshaibaz/edit-pdf)**<br>
 A PDF editor with 52 tools, also by Iamshaibaz. I brought it to the Mac, wrote its installer, fixed more than 90 bugs, doubled its tests to 179 and gave it its name and icon.
 
-Made with Python and Qt. The first release is on its way.
+Made with Python and Qt.
 
 <br clear="left">
 
