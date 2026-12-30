@@ -37,11 +37,20 @@ Before any change goes live, Playwright also tests the page in Chromium, Firefox
 
 ## What I do
 
-**Testing:** I test web apps from end to end, including their APIs and databases. Since April 2026 I've added more than 1,300 test files to one product. Earlier I built five test frameworks with Selenium, TestNG and Playwright.
+<picture><source media="(max-width: 1180px)" srcset="art/testing-tall.svg"><img src="art/testing-wide.svg" align="left" width="45%" alt="A red bug walks in, and a jar comes down and catches it."></picture> **Testing**<br>
+I test web apps from end to end, including their APIs and databases. Since April 2026 I've added more than 1,300 test files to one product. Earlier I built five test frameworks with Selenium, TestNG and Playwright.
 
-**Development:** I built most of the medical-record and CRM imports, text messaging and admin tools of a healthcare platform. I use TypeScript, React, Node.js, PostgreSQL and Redis. As side projects I've made a photo viewer in Swift, an ordering site with an Android app in Kotlin, and Mac versions of three Linux apps.
+<br clear="left">
 
-**DevOps:** I released to production more than 90 times in 2026. In the team's GitLab pipeline I split the unit tests into 8 parallel jobs and added the API contract check. For a friend's web app I set up the hosting on Vercel, Render and Neon, split the browser tests into 3 parallel jobs on GitHub Actions and added type and security checks. I've also written one-command installers for four desktop apps.
+<picture><source media="(max-width: 1180px)" srcset="art/development-tall.svg"><img src="art/development-wide.svg" align="left" width="45%" alt="A crane sets the last piece, a button, into a new web page, and the page moves on."></picture> **Development**<br>
+I built most of the medical-record and CRM imports, text messaging and admin tools of a healthcare platform. I use TypeScript, React, Node.js, PostgreSQL and Redis. As side projects I've made a photo viewer in Swift, an ordering site with an Android app in Kotlin, and Mac versions of three Linux apps.
+
+<br clear="left">
+
+<picture><source media="(max-width: 1180px)" srcset="art/devops-tall.svg"><img src="art/devops-wide.svg" align="left" width="45%" alt="A web page on wheels waits at a red light. When the light turns green, the driver gives a thumbs up and drives on."></picture> **DevOps**<br>
+I released to production more than 90 times in 2026. In the team's GitLab pipeline I split the unit tests into 8 parallel jobs and added the API contract check. For a friend's web app I set up the hosting on Vercel, Render and Neon, split the browser tests into 3 parallel jobs on GitHub Actions and added type and security checks. I've also written one-command installers for four desktop apps.
+
+<br clear="left">
 
 <p><picture>
   <source media="(max-width: 600px), (min-width: 768px) and (max-width: 860px)" srcset="art/pipeline-tall.svg">
@@ -302,3 +311,10 @@ Made with plain HTML, CSS and JavaScript. [Read the code](https://github.com/khl
 ## Say hi
 
 I love connecting with different people, so if you want to say hi, [find me on LinkedIn](https://www.linkedin.com/in/khaliq-anwar-b35322114/). I'll be happy to meet you. :)
+
+<p><a href="https://www.linkedin.com/in/khaliq-anwar-b35322114/">
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 860px)" srcset="art/hi-tall.svg">
+  <img src="art/hi-wide.svg" width="100%" alt="Say hi to me on LinkedIn. In the picture, a crash-test dummy drives in, waves and says hi in seven languages.">
+</picture>
+</a></p>
